@@ -10,7 +10,7 @@ authors:
     given-names: "Ümmügülsüm"
 preferred-citation:
   type: book-section
-  title: "Prompt-Injection-Resistant Hybrid Phishing Detection with Large Language Models for English and Turkish E-mail"
+  title: "Prompt-Injection-Resistant Phishing Detection with Large Language Models"
   authors:
     - family-names: "Çiftçi"
       given-names: "Ümmügülsüm"
