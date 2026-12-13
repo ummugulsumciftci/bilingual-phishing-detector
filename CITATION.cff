@@ -4,16 +4,16 @@ title: "Prompt-Injection-Resistant Bilingual Phishing Detector"
 version: "1.0"
 date-released: "2026-12-20"
 license: MIT
-repository-code: "https://github.com/[GITHUB_USER]/[REPO_NAME]"
+repository-code: "https://github.com/ummugulsumciftci/bilingual-phishing-detector"
 authors:
-  - family-names: "[Çiftçi]"
-    given-names: "[Ümmügülsüm]"
+  - family-names: "Çiftçi"
+    given-names: "Ümmügülsüm"
 preferred-citation:
   type: book-section
-  title: "[Chapter title]"
+  title: "Prompt-Injection-Resistant Hybrid Phishing Detection with Large Language Models for English and Turkish E-mail"
   authors:
-  - family-names: "[Çiftçi]"
-    given-names: "[Ümmügülsüm]"
+    - family-names: "Çiftçi"
+      given-names: "Ümmügülsüm"
   collection-title: "[Book title]"
   publisher:
     name: "Gazi University"
