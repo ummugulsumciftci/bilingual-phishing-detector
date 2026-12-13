@@ -25,3 +25,14 @@ jobs:
         run: bandit -r src -ll
       - name: Dependency vulnerability audit
         run: pip-audit -r requirements.txt
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the Docker image
+        run: docker build -f docker/Dockerfile -t phishing-detector .
+      - name: Run the detector in the container (rules only, no API key)
+        run: docker run --rm phishing-detector
+      - name: Run the tests in the container
+        run: docker run --rm --entrypoint pytest phishing-detector -q
