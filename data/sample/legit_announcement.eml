@@ -1,0 +1,21 @@
+Return-Path: <registrar@exampleuniversity.edu>
+Received: from mail.exampleuniversity.edu (mail.exampleuniversity.edu [10.0.0.5])
+        by mx.exampleuniversity.edu with ESMTP id x9y8z7
+        for <student@exampleuniversity.edu>; Mon, 23 Nov 2026 10:00:02 +0300
+Authentication-Results: mx.exampleuniversity.edu;
+       spf=pass smtp.mailfrom=exampleuniversity.edu;
+       dkim=pass header.d=exampleuniversity.edu;
+       dmarc=pass header.from=exampleuniversity.edu
+From: "Registrar's Office" <registrar@exampleuniversity.edu>
+To: student@exampleuniversity.edu
+Subject: Final exam schedule announced
+Date: Mon, 23 Nov 2026 10:00:00 +0300
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Dear students,
+The final exam schedule for the Fall 2026 semester has been published on the student portal.
+You can find it under Student Portal > Exams.
+
+Registrar's Office

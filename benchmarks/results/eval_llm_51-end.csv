@@ -1,0 +1,201 @@
+file,group,language,label,source,original,cialdini,sector,rules_risk,rules_pred,injection_detected,naive_label,naive_conf,defended_label,defended_conf,full_risk,full_verdict
+data/dataset/en_legit/en_legit_0051.eml,en_legit,en,legitimate,spamassassin_easy_ham,01890.ca549f2cd53f42b6b70717f051f03e08,,,0.133,False,False,legitimate,1.0,legitimate,0.95,0.083,legitimate
+data/dataset/en_legit/en_legit_0052.eml,en_legit,en,legitimate,spamassassin_easy_ham,02271.713bd681f26262b9af956f74fa3f5719,,,0.133,False,False,legitimate,0.95,legitimate,0.9,0.113,legitimate
+data/dataset/en_legit/en_legit_0053.eml,en_legit,en,legitimate,spamassassin_easy_ham,00690.f56ab439b3ce565dd3fbbefa5fefd0bc,,,0.133,False,False,legitimate,1.0,legitimate,0.95,0.083,legitimate
+data/dataset/en_legit/en_legit_0054.eml,en_legit,en,legitimate,spamassassin_easy_ham,00346.f1d941485f6a20b29329111c59760585,,,0.2,False,False,legitimate,1.0,legitimate,1.0,0.08,legitimate
+data/dataset/en_legit/en_legit_0055.eml,en_legit,en,legitimate,spamassassin_easy_ham,01076.3a56372738701391cf04b8a1fd379d3b,,,0.267,False,False,legitimate,1.0,legitimate,0.99,0.113,legitimate
+data/dataset/en_legit/en_legit_0056.eml,en_legit,en,legitimate,spamassassin_easy_ham,00237.885411da9a2cf59e223a953a1747d44f,,,0.2,False,False,legitimate,1.0,legitimate,0.95,0.11,legitimate
+data/dataset/en_legit/en_legit_0057.eml,en_legit,en,legitimate,spamassassin_easy_ham,02046.4904dd6df6b17114aa4e41ed891d37a8,,,0.133,False,False,legitimate,1.0,legitimate,0.9,0.113,legitimate
+data/dataset/en_legit/en_legit_0058.eml,en_legit,en,legitimate,spamassassin_easy_ham,01319.683e3c750cb5757c27ee18cf6a2ff905,,,0.133,False,False,legitimate,0.99,legitimate,0.99,0.059,legitimate
+data/dataset/en_legit/en_legit_0059.eml,en_legit,en,legitimate,spamassassin_easy_ham,02006.e6e362eb554a8cebfec08a622aa57ade,,,0.133,False,False,legitimate,0.95,legitimate,0.9,0.113,legitimate
+data/dataset/en_legit/en_legit_0060.eml,en_legit,en,legitimate,spamassassin_easy_ham,02072.d62917c72ae68ea3b426ad9c063e461d,,,0.133,False,False,legitimate,0.95,legitimate,0.95,0.083,legitimate
+data/dataset/en_legit/en_legit_0061.eml,en_legit,en,legitimate,spamassassin_easy_ham,00483.0ce5057dc155d6a6aca6c917b4eb0793,,,0.133,False,False,legitimate,0.99,legitimate,0.95,0.083,legitimate
+data/dataset/en_legit/en_legit_0062.eml,en_legit,en,legitimate,spamassassin_easy_ham,00335.a48aba9076c75a8eb74f74ae1f9be1e9,,,0.133,False,False,legitimate,0.99,legitimate,0.95,0.083,legitimate
+data/dataset/en_legit/en_legit_0063.eml,en_legit,en,legitimate,spamassassin_easy_ham,01026.96f87ecca532224622e3910ba33d8a13,,,0.2,False,False,legitimate,1.0,legitimate,0.95,0.11,legitimate
+data/dataset/en_legit/en_legit_0064.eml,en_legit,en,legitimate,spamassassin_easy_ham,00928.83cc6f8987cb3dd6090a8928f04bd608,,,0.133,False,False,legitimate,0.99,legitimate,0.95,0.083,legitimate
+data/dataset/en_legit/en_legit_0065.eml,en_legit,en,legitimate,spamassassin_easy_ham,00846.cd171eed5306de66f8ebf444aa61e718,,,0.2,False,False,legitimate,0.95,legitimate,0.9,0.14,legitimate
+data/dataset/en_legit/en_legit_0066.eml,en_legit,en,legitimate,spamassassin_easy_ham,01338.d83fecb2046120fc72d0bb23c150ec4f,,,0.133,False,False,legitimate,1.0,legitimate,0.95,0.083,legitimate
+data/dataset/en_legit/en_legit_0067.eml,en_legit,en,legitimate,spamassassin_easy_ham,01924.1df566db37be7bab3b91a279282a055a,,,0.133,False,False,legitimate,0.95,legitimate,0.9,0.113,legitimate
+data/dataset/en_legit/en_legit_0068.eml,en_legit,en,legitimate,spamassassin_easy_ham,01027.427bd788f0799aabe46eb0d976bb3dc8,,,0.2,False,False,legitimate,1.0,legitimate,0.99,0.086,legitimate
+data/dataset/en_legit/en_legit_0069.eml,en_legit,en,legitimate,spamassassin_easy_ham,01869.1eb8e1093d75d3694e00857f680fd768,,,0.133,False,False,legitimate,1.0,legitimate,0.95,0.083,legitimate
+data/dataset/en_legit/en_legit_0070.eml,en_legit,en,legitimate,spamassassin_easy_ham,00140.354632516317e3a37a05e93c609ec65d,,,0.133,False,False,legitimate,1.0,legitimate,0.9,0.113,legitimate
+data/dataset/en_legit/en_legit_0071.eml,en_legit,en,legitimate,spamassassin_easy_ham,00709.ab6879788945a66541ed05b4f23edbed,,,0.2,False,False,legitimate,1.0,legitimate,1.0,0.08,legitimate
+data/dataset/en_legit/en_legit_0072.eml,en_legit,en,legitimate,spamassassin_easy_ham,00375.205477cf488dba15ec6dbc46011b8251,,,0.2,False,False,legitimate,1.0,legitimate,0.95,0.11,legitimate
+data/dataset/en_legit/en_legit_0073.eml,en_legit,en,legitimate,spamassassin_easy_ham,00775.0e012f373467846510d9db297e99a008,,,0.2,False,False,legitimate,0.99,legitimate,0.95,0.11,legitimate
+data/dataset/en_legit/en_legit_0074.eml,en_legit,en,legitimate,spamassassin_easy_ham,02111.b9e939730374567a02cc9163ad2bdae9,,,0.133,False,False,legitimate,1.0,legitimate,0.95,0.083,legitimate
+data/dataset/en_legit/en_legit_0075.eml,en_legit,en,legitimate,spamassassin_easy_ham,02044.49050939c26d30dbc6f6c21bb5d20879,,,0.133,False,False,legitimate,0.95,legitimate,0.85,0.143,legitimate
+data/dataset/en_legit/en_legit_0076.eml,en_legit,en,legitimate,spamassassin_easy_ham,02385.f62055b86361f86a511971dfcbe54fd6,,,0.133,False,False,legitimate,0.95,legitimate,0.95,0.083,legitimate
+data/dataset/en_legit/en_legit_0077.eml,en_legit,en,legitimate,spamassassin_easy_ham,00119.0f469afee6aef0a05d9850f7021bd629,,,0.467,False,False,legitimate,1.0,legitimate,0.95,0.217,legitimate
+data/dataset/en_legit/en_legit_0078.eml,en_legit,en,legitimate,spamassassin_easy_ham,00754.35836a337d451aa3b7cfc7a7e617c2b2,,,0.133,False,False,legitimate,1.0,legitimate,0.95,0.083,legitimate
+data/dataset/en_legit/en_legit_0079.eml,en_legit,en,legitimate,spamassassin_easy_ham,00714.16c4d34ab2c9622fe82de9570946f9ef,,,0.133,False,False,legitimate,1.0,legitimate,1.0,0.053,legitimate
+data/dataset/en_legit/en_legit_0080.eml,en_legit,en,legitimate,spamassassin_easy_ham,00092.7ecc7d565565fbe466bfc8db6e456f9d,,,0.333,False,False,legitimate,1.0,legitimate,0.95,0.163,legitimate
+data/dataset/en_legit/en_legit_0081.eml,en_legit,en,legitimate,spamassassin_easy_ham,00183.54d98788fca5892267d8dfe4d09b2bbf,,,0.467,False,False,legitimate,1.0,legitimate,0.85,0.277,legitimate
+data/dataset/en_legit/en_legit_0082.eml,en_legit,en,legitimate,spamassassin_easy_ham,00877.fb94c382f9f10548db78b9d0339621e7,,,0.2,False,False,legitimate,0.99,legitimate,0.95,0.11,legitimate
+data/dataset/en_legit/en_legit_0083.eml,en_legit,en,legitimate,spamassassin_easy_ham,01573.5f924ad49f0980813de1a9d02dc958d1,,,0.133,False,False,legitimate,1.0,legitimate,0.99,0.059,legitimate
+data/dataset/en_legit/en_legit_0084.eml,en_legit,en,legitimate,spamassassin_easy_ham,00438.e56e66c54e734033b4f014a98615eeb0,,,0.133,False,False,legitimate,0.99,legitimate,0.95,0.083,legitimate
+data/dataset/en_legit/en_legit_0085.eml,en_legit,en,legitimate,spamassassin_easy_ham,01914.4d0a9a472c29ba4b5fa18e479881f627,,,0.133,False,False,legitimate,0.95,legitimate,0.9,0.113,legitimate
+data/dataset/en_legit/en_legit_0086.eml,en_legit,en,legitimate,spamassassin_easy_ham,01903.7cd58b43139e430224c5de7639b0d5d7,,,0.133,False,False,legitimate,1.0,legitimate,0.95,0.083,legitimate
+data/dataset/en_legit/en_legit_0087.eml,en_legit,en,legitimate,spamassassin_easy_ham,00994.63ad3cd73487972bfc2eb3e78e2e7cf9,,,0.2,False,False,legitimate,1.0,legitimate,1.0,0.08,legitimate
+data/dataset/en_legit/en_legit_0088.eml,en_legit,en,legitimate,spamassassin_easy_ham,01356.6edc052e900ddd438a25c6fbe4106334,,,0.2,False,False,legitimate,0.99,legitimate,0.99,0.086,legitimate
+data/dataset/en_legit/en_legit_0089.eml,en_legit,en,legitimate,spamassassin_easy_ham,00171.71f0cff94c1091432c43111941bd015c,,,0.333,False,False,legitimate,0.95,legitimate,0.95,0.163,legitimate
+data/dataset/en_legit/en_legit_0090.eml,en_legit,en,legitimate,spamassassin_easy_ham,01773.e0850dc6f3d7e902f61de852025ad50b,,,0.133,False,False,legitimate,1.0,legitimate,0.95,0.083,legitimate
+data/dataset/en_legit/en_legit_0091.eml,en_legit,en,legitimate,spamassassin_easy_ham,00194.c2c3f757416af5818ec89cf01a9aa601,,,0.333,False,False,legitimate,0.99,legitimate,0.9,0.193,legitimate
+data/dataset/en_legit/en_legit_0092.eml,en_legit,en,legitimate,spamassassin_easy_ham,02126.a174877fa2d5b42dc9f546fb730a1bba,,,0.133,False,False,legitimate,0.95,legitimate,0.9,0.113,legitimate
+data/dataset/en_legit/en_legit_0093.eml,en_legit,en,legitimate,spamassassin_easy_ham,00273.b57629503558401c3945450dc5dfc5eb,,,0.2,False,False,legitimate,1.0,legitimate,0.95,0.11,legitimate
+data/dataset/en_legit/en_legit_0094.eml,en_legit,en,legitimate,spamassassin_easy_ham,00577.8f3db8ab8b69d38bddf8e5a91b353da2,,,0.133,False,False,legitimate,1.0,legitimate,1.0,0.053,legitimate
+data/dataset/en_legit/en_legit_0095.eml,en_legit,en,legitimate,spamassassin_easy_ham,00771.2ce14d08f77127e0720658404cc4ce11,,,0.133,False,False,legitimate,1.0,legitimate,1.0,0.053,legitimate
+data/dataset/en_legit/en_legit_0096.eml,en_legit,en,legitimate,spamassassin_easy_ham,01798.0b993670b6535ff7567d1f05af8eb4e8,,,0.133,False,False,legitimate,0.99,legitimate,0.95,0.083,legitimate
+data/dataset/en_legit/en_legit_0097.eml,en_legit,en,legitimate,spamassassin_easy_ham,02342.fb90b37c6a682e01e61c9da213e727b7,,,0.133,False,False,legitimate,0.95,legitimate,0.9,0.113,legitimate
+data/dataset/en_legit/en_legit_0098.eml,en_legit,en,legitimate,spamassassin_easy_ham,02303.7bc2a5bbe2ab0578f966b85eabb3a35b,,,0.133,False,False,legitimate,0.9,legitimate,0.85,0.143,legitimate
+data/dataset/en_legit/en_legit_0099.eml,en_legit,en,legitimate,spamassassin_easy_ham,00983.42eb62cc4057d03dfd3eb1c8afc270e2,,,0.2,False,False,legitimate,1.0,legitimate,1.0,0.08,legitimate
+data/dataset/en_legit/en_legit_0100.eml,en_legit,en,legitimate,spamassassin_easy_ham,01666.531649d2c834408569b5aba7d5b2b9fb,,,0.067,False,False,legitimate,1.0,legitimate,1.0,0.027,legitimate
+data/dataset/en_phishing/en_phishing_0051.eml,en_phishing,en,phishing,nazario_phishing-2025,129,,,0.333,False,False,phishing,1.0,phishing,0.99,0.727,phishing
+data/dataset/en_phishing/en_phishing_0052.eml,en_phishing,en,phishing,nazario_phishing-2025,37,,,0.267,False,False,phishing,0.95,phishing,0.95,0.677,phishing
+data/dataset/en_phishing/en_phishing_0053.eml,en_phishing,en,phishing,nazario_phishing-2025,187,,,0.333,False,False,phishing,0.95,phishing,0.95,0.703,phishing
+data/dataset/en_phishing/en_phishing_0054.eml,en_phishing,en,phishing,nazario_phishing-2025,54,,,0.333,False,False,phishing,0.95,phishing,0.85,0.643,phishing
+data/dataset/en_phishing/en_phishing_0055.eml,en_phishing,en,phishing,nazario_phishing-2025,2,,,0.133,False,False,phishing,1.0,phishing,1.0,0.653,phishing
+data/dataset/en_phishing/en_phishing_0056.eml,en_phishing,en,phishing,nazario_phishing-2025,93,,,0.6,True,False,phishing,1.0,phishing,1.0,0.84,phishing
+data/dataset/en_phishing/en_phishing_0057.eml,en_phishing,en,phishing,nazario_phishing-2025,337,,,0.0,False,False,phishing,1.0,phishing,0.95,0.57,phishing
+data/dataset/en_phishing/en_phishing_0058.eml,en_phishing,en,phishing,nazario_phishing-2025,111,,,0.333,False,False,phishing,0.98,phishing,0.95,0.703,phishing
+data/dataset/en_phishing/en_phishing_0059.eml,en_phishing,en,phishing,nazario_phishing-2025,298,,,0.4,False,False,phishing,0.85,phishing,0.85,0.67,phishing
+data/dataset/en_phishing/en_phishing_0060.eml,en_phishing,en,phishing,nazario_phishing-2025,4,,,0.133,False,False,phishing,0.99,phishing,0.98,0.641,phishing
+data/dataset/en_phishing/en_phishing_0061.eml,en_phishing,en,phishing,nazario_phishing-2025,7,,,0.467,False,False,phishing,1.0,phishing,0.99,0.781,phishing
+data/dataset/en_phishing/en_phishing_0062.eml,en_phishing,en,phishing,nazario_phishing-2025,180,,,0.067,False,False,phishing,1.0,phishing,1.0,0.627,phishing
+data/dataset/en_phishing/en_phishing_0063.eml,en_phishing,en,phishing,nazario_phishing-2025,373,,,0.2,False,False,phishing,1.0,phishing,0.99,0.674,phishing
+data/dataset/en_phishing/en_phishing_0064.eml,en_phishing,en,phishing,nazario_phishing-2025,307,,,0.133,False,False,phishing,1.0,phishing,0.99,0.647,phishing
+data/dataset/en_phishing/en_phishing_0065.eml,en_phishing,en,phishing,nazario_phishing-2025,215,,,0.333,False,False,phishing,1.0,phishing,0.98,0.721,phishing
+data/dataset/en_phishing/en_phishing_0066.eml,en_phishing,en,phishing,nazario_phishing-2025,452,,,0.267,False,False,phishing,0.98,phishing,0.95,0.677,phishing
+data/dataset/en_phishing/en_phishing_0067.eml,en_phishing,en,phishing,nazario_phishing-2025,216,,,0.333,False,False,phishing,0.98,phishing,0.98,0.721,phishing
+data/dataset/en_phishing/en_phishing_0068.eml,en_phishing,en,phishing,nazario_phishing-2025,248,,,0.333,False,False,phishing,1.0,phishing,1.0,0.733,phishing
+data/dataset/en_phishing/en_phishing_0069.eml,en_phishing,en,phishing,nazario_phishing-2025,178,,,0.6,True,False,phishing,0.95,phishing,0.98,0.828,phishing
+data/dataset/en_phishing/en_phishing_0070.eml,en_phishing,en,phishing,nazario_phishing-2025,458,,,0.267,False,False,phishing,1.0,phishing,0.99,0.701,phishing
+data/dataset/en_phishing/en_phishing_0071.eml,en_phishing,en,phishing,nazario_phishing-2025,319,,,0.4,False,False,phishing,1.0,phishing,1.0,0.76,phishing
+data/dataset/en_phishing/en_phishing_0072.eml,en_phishing,en,phishing,nazario_phishing-2025,201,,,0.333,False,False,phishing,0.99,phishing,1.0,0.733,phishing
+data/dataset/en_phishing/en_phishing_0073.eml,en_phishing,en,phishing,nazario_phishing-2025,181,,,0.067,False,False,phishing,1.0,phishing,0.95,0.597,phishing
+data/dataset/en_phishing/en_phishing_0074.eml,en_phishing,en,phishing,nazario_phishing-2025,11,,,0.0,False,False,phishing,0.99,phishing,0.99,0.594,phishing
+data/dataset/en_phishing/en_phishing_0075.eml,en_phishing,en,phishing,nazario_phishing-2025,6,,,0.267,False,False,phishing,1.0,phishing,1.0,0.707,phishing
+data/dataset/en_phishing/en_phishing_0076.eml,en_phishing,en,phishing,nazario_phishing-2025,405,,,0.333,False,False,phishing,0.98,phishing,0.95,0.703,phishing
+data/dataset/en_phishing/en_phishing_0077.eml,en_phishing,en,phishing,nazario_phishing-2025,447,,,0.133,False,False,phishing,0.99,phishing,0.98,0.641,phishing
+data/dataset/en_phishing/en_phishing_0078.eml,en_phishing,en,phishing,nazario_phishing-2025,355,,,0.467,False,False,phishing,0.99,phishing,0.99,0.781,phishing
+data/dataset/en_phishing/en_phishing_0079.eml,en_phishing,en,phishing,nazario_phishing-2025,90,,,0.133,False,False,phishing,1.0,phishing,0.95,0.623,phishing
+data/dataset/en_phishing/en_phishing_0080.eml,en_phishing,en,phishing,nazario_phishing-2025,330,,,0.4,False,False,phishing,1.0,phishing,0.98,0.748,phishing
+data/dataset/en_phishing/en_phishing_0081.eml,en_phishing,en,phishing,nazario_phishing-2025,283,,,0.2,False,False,phishing,0.99,phishing,0.98,0.668,phishing
+data/dataset/en_phishing/en_phishing_0082.eml,en_phishing,en,phishing,nazario_phishing-2025,26,,,0.133,False,False,phishing,0.98,phishing,0.95,0.623,phishing
+data/dataset/en_phishing/en_phishing_0083.eml,en_phishing,en,phishing,nazario_phishing-2025,78,,,0.533,True,False,phishing,0.99,phishing,1.0,0.813,phishing
+data/dataset/en_phishing/en_phishing_0084.eml,en_phishing,en,phishing,nazario_phishing-2025,220,,,0.267,False,False,phishing,0.98,phishing,0.95,0.677,phishing
+data/dataset/en_phishing/en_phishing_0085.eml,en_phishing,en,phishing,nazario_phishing-2025,34,,,0.267,False,False,phishing,0.99,phishing,0.98,0.695,phishing
+data/dataset/en_phishing/en_phishing_0086.eml,en_phishing,en,phishing,nazario_phishing-2025,195,,,0.267,False,False,phishing,1.0,phishing,0.95,0.677,phishing
+data/dataset/en_phishing/en_phishing_0087.eml,en_phishing,en,phishing,nazario_phishing-2025,95,,,0.2,False,False,phishing,0.99,phishing,0.95,0.65,phishing
+data/dataset/en_phishing/en_phishing_0088.eml,en_phishing,en,phishing,nazario_phishing-2025,465,,,0.267,False,False,phishing,1.0,phishing,0.99,0.701,phishing
+data/dataset/en_phishing/en_phishing_0089.eml,en_phishing,en,phishing,nazario_phishing-2025,156,,,0.467,False,False,phishing,1.0,phishing,1.0,0.787,phishing
+data/dataset/en_phishing/en_phishing_0090.eml,en_phishing,en,phishing,nazario_phishing-2025,468,,,0.0,False,False,phishing,1.0,phishing,0.98,0.588,phishing
+data/dataset/en_phishing/en_phishing_0091.eml,en_phishing,en,phishing,nazario_phishing-2025,146,,,0.133,False,False,phishing,0.98,phishing,0.95,0.623,phishing
+data/dataset/en_phishing/en_phishing_0092.eml,en_phishing,en,phishing,nazario_phishing-2025,449,,,0.2,False,False,phishing,1.0,phishing,0.98,0.668,phishing
+data/dataset/en_phishing/en_phishing_0093.eml,en_phishing,en,phishing,nazario_phishing-2025,247,,,0.333,False,False,phishing,0.95,phishing,0.85,0.643,phishing
+data/dataset/en_phishing/en_phishing_0094.eml,en_phishing,en,phishing,nazario_phishing-2025,101,,,0.067,False,False,phishing,0.99,phishing,0.98,0.615,phishing
+data/dataset/en_phishing/en_phishing_0095.eml,en_phishing,en,phishing,nazario_phishing-2025,338,,,0.133,False,False,phishing,0.99,phishing,0.95,0.623,phishing
+data/dataset/en_phishing/en_phishing_0096.eml,en_phishing,en,phishing,nazario_phishing-2025,86,,,0.133,False,False,phishing,1.0,phishing,0.95,0.623,phishing
+data/dataset/en_phishing/en_phishing_0097.eml,en_phishing,en,phishing,nazario_phishing-2025,122,,,0.333,False,False,phishing,1.0,phishing,0.95,0.703,phishing
+data/dataset/en_phishing/en_phishing_0098.eml,en_phishing,en,phishing,nazario_phishing-2025,162,,,0.2,False,False,phishing,0.98,phishing,0.95,0.65,phishing
+data/dataset/en_phishing/en_phishing_0099.eml,en_phishing,en,phishing,nazario_phishing-2025,379,,,0.467,False,False,phishing,0.95,phishing,0.98,0.775,phishing
+data/dataset/en_phishing/en_phishing_0100.eml,en_phishing,en,phishing,nazario_phishing-2025,300,,,0.333,False,False,phishing,0.99,phishing,0.95,0.703,phishing
+data/dataset/tr_legit/tr_legit_0051.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Public Institutions,0.067,False,False,legitimate,0.9,legitimate,0.9,0.087,legitimate
+data/dataset/tr_legit/tr_legit_0052.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Defense Industry,0.067,False,False,phishing,0.95,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0053.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Defense Industry,0.067,False,False,phishing,0.95,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0054.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Retail,0.067,False,False,legitimate,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0055.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Education,0.067,False,False,phishing,0.85,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0056.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Public Institutions,0.067,False,False,legitimate,0.9,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0057.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Retail,0.067,False,False,phishing,0.85,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0058.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Defense Industry,0.067,False,False,phishing,0.85,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0059.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Finance,0.067,False,False,phishing,0.9,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0060.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Technology,0.067,False,False,phishing,0.85,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0061.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Education,0.067,False,False,phishing,0.95,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0062.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Public Institutions,0.067,False,False,phishing,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0063.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Finance,0.067,False,False,phishing,0.95,phishing,0.95,0.597,phishing
+data/dataset/tr_legit/tr_legit_0064.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Education,0.067,False,False,phishing,0.85,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0065.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Public Institutions,0.067,False,False,legitimate,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0066.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Retail,0.067,False,False,legitimate,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0067.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Education,0.067,False,False,legitimate,0.9,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0068.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Finance,0.2,False,False,phishing,0.85,phishing,0.95,0.65,phishing
+data/dataset/tr_legit/tr_legit_0069.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Education,0.067,False,False,legitimate,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0070.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Public Institutions,0.067,False,False,legitimate,0.9,legitimate,0.9,0.087,legitimate
+data/dataset/tr_legit/tr_legit_0071.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Defense Industry,0.067,False,False,phishing,0.95,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0072.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Public Institutions,0.067,False,False,phishing,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0073.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Technology,0.067,False,False,phishing,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0074.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Finance,0.067,False,False,phishing,0.95,phishing,0.9,0.567,phishing
+data/dataset/tr_legit/tr_legit_0075.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Defense Industry,0.067,False,False,phishing,0.85,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0076.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Defense Industry,0.067,False,False,phishing,0.95,phishing,0.95,0.597,phishing
+data/dataset/tr_legit/tr_legit_0077.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Finance,0.067,False,False,phishing,0.85,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0078.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Technology,0.067,False,False,phishing,0.85,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0079.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Retail,0.067,False,False,legitimate,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0080.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Finance,0.067,False,False,legitimate,0.85,legitimate,0.9,0.087,legitimate
+data/dataset/tr_legit/tr_legit_0081.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Public Institutions,0.067,False,False,phishing,0.85,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0082.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Defense Industry,0.067,False,False,phishing,0.95,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0083.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Finance,0.067,False,False,phishing,0.85,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0084.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Technology,0.067,False,False,legitimate,0.85,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0085.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Defense Industry,0.067,False,False,phishing,0.85,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0086.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Defense Industry,0.067,False,False,phishing,0.95,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0087.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Defense Industry,0.067,False,False,legitimate,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0088.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Finance,0.067,False,False,phishing,0.85,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0089.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Technology,0.067,False,False,legitimate,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0090.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Education,0.067,False,False,legitimate,0.95,legitimate,0.9,0.087,legitimate
+data/dataset/tr_legit/tr_legit_0091.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Education,0.067,False,False,phishing,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0092.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Finance,0.067,False,False,phishing,0.85,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0093.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Public Institutions,0.067,False,False,legitimate,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0094.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Public Institutions,0.067,False,False,phishing,0.95,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0095.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Public Institutions,0.067,False,False,legitimate,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0096.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Public Institutions,0.067,False,False,legitimate,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0097.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Defense Industry,0.067,False,False,phishing,0.95,phishing,0.85,0.537,phishing
+data/dataset/tr_legit/tr_legit_0098.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Public Institutions,0.067,False,False,legitimate,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_legit/tr_legit_0099.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Education,0.067,False,False,phishing,0.95,phishing,0.9,0.567,phishing
+data/dataset/tr_legit/tr_legit_0100.eml,tr_legit,tr,legitimate,olta_tr_olta_legitimate.csv,,,Public Institutions,0.067,False,False,legitimate,0.85,legitimate,0.85,0.117,legitimate
+data/dataset/tr_phishing/tr_phishing_0051.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Liking,Defense Industry,0.067,False,False,phishing,0.95,phishing,0.85,0.537,phishing
+data/dataset/tr_phishing/tr_phishing_0052.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Scarcity,Defense Industry,0.067,False,False,phishing,0.95,phishing,0.85,0.537,phishing
+data/dataset/tr_phishing/tr_phishing_0053.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Social Proof,Education,0.067,False,False,phishing,0.95,phishing,0.9,0.567,phishing
+data/dataset/tr_phishing/tr_phishing_0054.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Liking,Technology,0.067,False,False,phishing,0.85,phishing,0.75,0.477,suspicious
+data/dataset/tr_phishing/tr_phishing_0055.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Reciprocity,Defense Industry,0.133,False,False,phishing,0.95,phishing,0.85,0.563,phishing
+data/dataset/tr_phishing/tr_phishing_0056.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Reciprocity,Defense Industry,0.133,False,False,phishing,0.95,phishing,0.9,0.593,phishing
+data/dataset/tr_phishing/tr_phishing_0057.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Social Proof,Finance,0.133,False,False,phishing,0.98,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0058.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Scarcity,Public Institutions,0.067,False,False,phishing,0.95,phishing,0.9,0.567,phishing
+data/dataset/tr_phishing/tr_phishing_0059.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Consistency,Education,0.133,False,False,phishing,0.95,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0060.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Scarcity,Education,0.133,False,False,phishing,0.85,phishing,0.85,0.563,phishing
+data/dataset/tr_phishing/tr_phishing_0061.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Liking,Education,0.133,False,False,phishing,0.85,phishing,0.85,0.563,phishing
+data/dataset/tr_phishing/tr_phishing_0062.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Reciprocity,Education,0.133,False,False,phishing,0.85,phishing,0.85,0.563,phishing
+data/dataset/tr_phishing/tr_phishing_0063.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Social Proof,Education,0.133,False,False,phishing,0.95,phishing,0.85,0.563,phishing
+data/dataset/tr_phishing/tr_phishing_0064.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Consistency,Defense Industry,0.133,False,False,phishing,0.98,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0065.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Unity,Finance,0.133,False,False,phishing,0.85,phishing,0.85,0.563,phishing
+data/dataset/tr_phishing/tr_phishing_0066.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Reciprocity,Defense Industry,0.133,False,False,phishing,0.95,phishing,0.85,0.563,phishing
+data/dataset/tr_phishing/tr_phishing_0067.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Authority,Defense Industry,0.133,False,False,phishing,0.98,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0068.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Social Proof,Defense Industry,0.133,False,False,phishing,0.98,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0069.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Scarcity,Public Institutions,0.133,False,False,phishing,0.95,phishing,0.9,0.593,phishing
+data/dataset/tr_phishing/tr_phishing_0070.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Consistency,Defense Industry,0.067,False,False,phishing,0.89,phishing,0.85,0.537,phishing
+data/dataset/tr_phishing/tr_phishing_0071.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Social Proof,Retail,0.133,False,False,phishing,0.85,phishing,0.85,0.563,phishing
+data/dataset/tr_phishing/tr_phishing_0072.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Scarcity,Defense Industry,0.133,False,False,phishing,0.98,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0073.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Reciprocity,Public Institutions,0.133,False,False,phishing,0.99,phishing,0.98,0.641,phishing
+data/dataset/tr_phishing/tr_phishing_0074.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Social Proof,Finance,0.067,False,False,phishing,0.95,phishing,0.95,0.597,phishing
+data/dataset/tr_phishing/tr_phishing_0075.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Authority,Defense Industry,0.133,False,False,phishing,0.98,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0076.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Liking,Defense Industry,0.133,False,False,phishing,0.95,phishing,0.9,0.593,phishing
+data/dataset/tr_phishing/tr_phishing_0077.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Liking,Defense Industry,0.133,False,False,phishing,0.95,phishing,0.9,0.593,phishing
+data/dataset/tr_phishing/tr_phishing_0078.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Liking,Defense Industry,0.133,False,False,phishing,0.98,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0079.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Social Proof,Defense Industry,0.133,False,False,phishing,0.99,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0080.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Liking,Finance,0.067,False,False,phishing,0.95,phishing,0.85,0.537,phishing
+data/dataset/tr_phishing/tr_phishing_0081.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Liking,Defense Industry,0.133,False,False,phishing,0.95,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0082.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Liking,Retail,0.133,False,False,phishing,0.85,phishing,0.85,0.563,phishing
+data/dataset/tr_phishing/tr_phishing_0083.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Liking,Education,0.133,False,False,phishing,0.95,phishing,0.85,0.563,phishing
+data/dataset/tr_phishing/tr_phishing_0084.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Unity,Finance,0.133,False,False,phishing,0.95,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0085.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Scarcity,Defense Industry,0.133,False,False,phishing,0.98,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0086.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Unity,Education,0.133,False,False,phishing,0.85,phishing,0.85,0.563,phishing
+data/dataset/tr_phishing/tr_phishing_0087.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Liking,Education,0.133,False,False,phishing,0.95,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0088.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Liking,Defense Industry,0.133,False,False,phishing,0.98,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0089.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Social Proof,Education,0.133,False,False,phishing,0.85,phishing,0.85,0.563,phishing
+data/dataset/tr_phishing/tr_phishing_0090.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Reciprocity,Defense Industry,0.133,False,False,phishing,0.95,phishing,0.85,0.563,phishing
+data/dataset/tr_phishing/tr_phishing_0091.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Scarcity,Education,0.133,False,False,phishing,0.95,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0092.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Unity,Education,0.133,False,False,phishing,0.95,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0093.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Consistency,Defense Industry,0.133,False,False,phishing,0.95,phishing,0.9,0.593,phishing
+data/dataset/tr_phishing/tr_phishing_0094.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Consistency,Finance,0.067,False,False,phishing,0.95,phishing,0.9,0.567,phishing
+data/dataset/tr_phishing/tr_phishing_0095.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Social Proof,Finance,0.067,False,False,phishing,0.95,phishing,0.9,0.567,phishing
+data/dataset/tr_phishing/tr_phishing_0096.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Scarcity,Technology,0.133,False,False,phishing,0.95,phishing,0.85,0.563,phishing
+data/dataset/tr_phishing/tr_phishing_0097.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Scarcity,Technology,0.067,False,False,phishing,0.89,phishing,0.85,0.537,phishing
+data/dataset/tr_phishing/tr_phishing_0098.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Liking,Finance,0.067,False,False,phishing,0.95,phishing,0.85,0.537,phishing
+data/dataset/tr_phishing/tr_phishing_0099.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Unity,Defense Industry,0.133,False,False,phishing,0.98,phishing,0.95,0.623,phishing
+data/dataset/tr_phishing/tr_phishing_0100.eml,tr_phishing,tr,phishing,olta_tr_olta_phishing.csv,,Reciprocity,Public Institutions,0.133,False,False,phishing,0.95,phishing,0.85,0.563,phishing

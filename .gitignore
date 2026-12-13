@@ -1,0 +1,17 @@
+# secrets - never commit
+.env
+
+# environment and caches
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# e-mail corpora: download them, do not redistribute (see data/README.md)
+data/raw/
+data/dataset/
+data/attacks/
+
+# local helper scripts
+probe.py
+find_demo.py

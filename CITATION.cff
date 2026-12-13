@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the book chapter below."
+title: "Prompt-Injection-Resistant Bilingual Phishing Detector"
+version: "1.0"
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/[GITHUB_USER]/[REPO_NAME]"
+authors:
+  - family-names: "[Çiftçi]"
+    given-names: "[Ümmügülsüm]"
+preferred-citation:
+  type: book-section
+  title: "[Chapter title]"
+  authors:
+  - family-names: "[Çiftçi]"
+    given-names: "[Ümmügülsüm]"
+  collection-title: "[Book title]"
+  publisher:
+    name: "Gazi University"
+  year: 2026

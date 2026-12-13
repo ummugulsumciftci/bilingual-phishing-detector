@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install -r requirements.txt flake8
+      - name: Lint (syntax errors and undefined names)
+        run: flake8 src tests --select=E9,F63,F7,F82 --show-source --statistics
+      - name: Unit tests (no API key needed)
+        run: pytest -v
+      - name: Static security analysis (fails on medium or high findings)
+        run: bandit -r src -ll
+      - name: Dependency vulnerability audit
+        run: pip-audit -r requirements.txt

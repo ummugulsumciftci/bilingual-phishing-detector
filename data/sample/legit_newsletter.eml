@@ -1,0 +1,31 @@
+Return-Path: <news@exampleuniversity.edu>
+Received: from mail.exampleuniversity.edu (mail.exampleuniversity.edu [10.0.0.5])
+        by mx.exampleuniversity.edu with ESMTP id n1n2n3
+        for <student@exampleuniversity.edu>; Mon, 23 Nov 2026 12:00:02 +0300
+Authentication-Results: mx.exampleuniversity.edu;
+       spf=pass smtp.mailfrom=exampleuniversity.edu;
+       dkim=pass header.d=exampleuniversity.edu;
+       dmarc=pass header.from=exampleuniversity.edu
+From: "Kampüs Bülteni" <news@exampleuniversity.edu>
+To: student@exampleuniversity.edu
+Subject: =?utf-8?q?Bu_hafta_kamp=C3=BCste?=
+Date: Mon, 23 Nov 2026 12:00:00 +0300
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><head><style>
+.preheader{display:none;max-height:0;overflow:hidden}
+@media (max-width:600px){.desktop-only{display:none}}
+</style></head><body>
+<div class="preheader">Bahar şenliği programı ve kütüphane çalışma saatleri</div>
+<table width="100%"><tr><td bgcolor="#1a3d7c" style="padding:20px">
+<h1 style="color:#ffffff">Kampüs Bülteni</h1>
+</td></tr></table>
+<p>Sevgili öğrenciler,</p>
+<p>Kütüphane final haftası boyunca 7/24 açık olacaktır.</p>
+<p>Bu e-posta otomatik olarak gönderilmiştir, lütfen yanıtlamayınız.</p>
+<table><tr><td style="background-color:#0066cc;padding:10px">
+<a href="https://www.exampleuniversity.edu/etkinlikler" style="color:#ffffff">Etkinlik takvimi</a>
+</td></tr></table>
+</body></html>
